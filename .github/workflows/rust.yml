@@ -224,12 +224,3 @@ jobs:
         }
       ]
     }
-
-  # Branch protection requires both check names. Keep one list of required jobs.
-  ci:
-    if: ${{ always() }}
-    needs: [all-required-checks-complete]
-    runs-on: ubuntu-latest
-    steps:
-      - name: Verify that all required checks passed
-        run: test "${{ needs.all-required-checks-complete.result }}" = success
