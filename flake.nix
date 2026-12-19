@@ -94,7 +94,7 @@
           ci =
             pkgs.mkShell {
               inherit nativeBuildInputs;
-              buildInputs = [pkgs.nodePackages.markdown-link-check pkgs.alejandra] ++ buildInputs;
+              buildInputs = [pkgs.lychee pkgs.alejandra] ++ buildInputs;
               RUST_SRC_PATH = "${pkgs.rust.packages.stable.rustPlatform.rustLibSrc}";
             }
             // buildEnvVars;

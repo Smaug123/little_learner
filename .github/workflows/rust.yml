@@ -197,7 +197,7 @@ jobs:
         },
         {
           "name": "Run link checker",
-          "run": "nix develop .#ci --command markdown-link-check README.md"
+          "run": "nix develop .#ci --command lychee README.md"
         }
       ]
     }
