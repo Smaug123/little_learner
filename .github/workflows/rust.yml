@@ -15,12 +15,12 @@ jobs:
       "runs-on": "ubuntu-latest",
       "steps": [
         {
-          "uses": "actions/checkout@v3",
+          "uses": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
           "name": "Checkout"
         },
         {
           "name": "Install Nix",
-          "uses": "cachix/install-nix-action@v17",
+          "uses": "cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877",
           "with": { "extra_nix_config": "access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}" }
         },
         {
@@ -35,12 +35,12 @@ jobs:
       "runs-on": "ubuntu-latest",
       "steps": [
         {
-          "uses": "actions/checkout@v3",
+          "uses": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
           "name": "Checkout"
         },
         {
           "name": "Install Nix",
-          "uses": "cachix/install-nix-action@v17",
+          "uses": "cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877",
           "with": { "extra_nix_config": "access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}" }
         },
         {
@@ -56,12 +56,12 @@ jobs:
     #      "runs-on": "ubuntu-latest",
     #      "steps": [
     #        {
-    #          "uses": "actions/checkout@v3",
+    #          "uses": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
     #          "name": "Checkout"
     #        },
     #        {
     #          "name": "Install Nix",
-    #          "uses": "cachix/install-nix-action@v17",
+    #          "uses": "cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877",
     #          "with": { "extra_nix_config": "access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}" }
     #        },
     #        {
@@ -77,12 +77,12 @@ jobs:
       "runs-on": "ubuntu-latest",
       "steps": [
         {
-          "uses": "actions/checkout@v3",
+          "uses": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
           "name": "Checkout"
         },
         {
           "name": "Install Nix",
-          "uses": "cachix/install-nix-action@v17",
+          "uses": "cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877",
           "with": { "extra_nix_config": "access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}" }
         },
         {
@@ -98,12 +98,12 @@ jobs:
       "runs-on": "ubuntu-latest",
       "steps": [
         {
-          "uses": "actions/checkout@v3",
+          "uses": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
           "name": "Checkout"
         },
         {
           "name": "Install Nix",
-          "uses": "cachix/install-nix-action@v17",
+          "uses": "cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877",
           "with": { "extra_nix_config": "access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}" }
         },
         {
@@ -119,12 +119,12 @@ jobs:
       "runs-on": "ubuntu-latest",
       "steps": [
         {
-          "uses": "actions/checkout@v3",
+          "uses": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
           "name": "Checkout"
         },
         {
           "name": "Install Nix",
-          "uses": "cachix/install-nix-action@v17",
+          "uses": "cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877",
           "with": { "extra_nix_config": "access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}" }
         },
         {
@@ -140,13 +140,18 @@ jobs:
       "runs-on": "ubuntu-latest",
       "steps": [
         {
-          "uses": "actions/checkout@v3",
+          "uses": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
           "name": "Checkout"
         },
         {
           "name": "Install Nix",
-          "uses": "cachix/install-nix-action@v17",
+          "uses": "cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877",
           "with": { "extra_nix_config": "access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}" }
+        },
+        {
+          "name": "Read from Cachix",
+          "uses": "cachix/cachix-action@38b082610b782e7e93e209c35fd730d399dee866",
+          "with": { "name": "smaug123", "skipPush": true }
         },
         {
           "name": "Build app",
@@ -161,12 +166,12 @@ jobs:
       "runs-on": "ubuntu-latest",
       "steps": [
         {
-          "uses": "actions/checkout@v3",
+          "uses": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
           "name": "Checkout"
         },
         {
           "name": "Install Nix",
-          "uses": "cachix/install-nix-action@v17",
+          "uses": "cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877",
           "with": { "extra_nix_config": "access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}" }
         },
         {
@@ -182,17 +187,17 @@ jobs:
       "runs-on": "ubuntu-latest",
       "steps": [
         {
-          "uses": "actions/checkout@v3",
+          "uses": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
           "name": "Checkout"
         },
         {
           "name": "Install Nix",
-          "uses": "cachix/install-nix-action@v17",
+          "uses": "cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877",
           "with": { "extra_nix_config": "access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}" }
         },
         {
           "name": "Run link checker",
-          "run": "nix develop .#ci --command markdown-link-check README.md"
+          "run": "nix develop .#ci --command lychee README.md"
         }
       ]
     }
@@ -214,7 +219,7 @@ jobs:
       "runs-on": "ubuntu-latest",
       "steps": [
         {
-          "uses": "Smaug123/all-required-checks-complete-action@05b40a8c47ef0b175ea326e9abb09802cb67b44e",
+          "uses": "G-Research/common-actions/check-required-lite@2b7dc49cb14f3344fbe6019c14a31165e258c059",
           "with": { "needs-context": "${{ toJson(needs) }}" }
         }
       ]

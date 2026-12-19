@@ -7,7 +7,7 @@ steps:
       - nix develop --command cargo -- fmt --all -- --check
       - nix develop --command cargo -- clippy -- -D warnings -W clippy::must_use_candidate
       - nix develop .#ci --command alejandra -- --check .
-      - nix develop .#ci --command markdown-link-check README.md
+      - nix develop .#ci --command lychee README.md
       # Test
       - nix develop --command cargo test --verbose --release
       - nix develop --command cargo test --verbose
